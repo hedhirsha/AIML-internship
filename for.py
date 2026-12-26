@@ -104,14 +104,13 @@ for yr in range(yr1,yr2+1):
     if yr%4==0:
         print(yr)
 
-# n = int(input("how many numbers?"))
-# total = 0
-# for i in range(n):
-#     num = int(input("enter numbers for avg"))
-#     total += num
-# avg = total / n
-
-# print(avg)
+n = int(input("how many numbers?"))
+total = 0
+for i in range(n):
+    num = int(input("enter numbers for avg"))
+   total += num
+avg = total / n
+print(avg)
 
 n = 8
 count = 0
@@ -134,41 +133,38 @@ for i in range(1,101):
     if count ==2:
         print(i)
 
+n = int(input("how many numbers"))
+numbers = []
+for i in range(n):
+    num = int(input("enter numbers "))
+    numbers.append(num)
 
-# n = int(input("how many numbers"))
-# numbers = []
-# for i in range(n):
-#     num = int(input("enter numbers "))
-#     numbers.append(num)
+small = min(numbers)
+for i in range(1,small+1):
+    count = 0
 
-# small = min(numbers)
-# for i in range(1,small+1):
-#     count = 0
+    for num in numbers:
+        if num%i ==0:
+            count += 1
+    if count== n:
+        gcd = i
+print(gcd)
 
-#     for num in numbers:
-#         if num%i ==0:
-#             count += 1
+n = int(input("how many numbers?"))
+numbers = []
+for i in range(n):
+    numbers.append(int(input("enter number: ")))
+largest = max(numbers)
 
-#     if count== n:
-#         gcd = i
-# print(gcd)
+for i in range(largest, 1 + largest*max(numbers),largest):
+    count =0
+    for num in numbers:
+        if i%num == 0:
+            count += 1
 
-# n = int(input("how many numbers?"))
-# numbers = []
-# for i in range(n):
-#     numbers.append(int(input("enter number: ")))
-# largest = max(numbers)
-
-# for i in range(largest, 1 + largest*max(numbers),largest):
-#     count =0
-
-#     for num in numbers:
-#         if i%num == 0:
-#             count += 1
-
-#     if count==n:
-#         print(i)
-#         break
+    if count==n:
+        print(i)
+        break
 
 for i in range(1,6):
     for j in range(i):
